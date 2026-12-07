@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T15:36:53+00:00",
-  "next_update_expected_at": "2026-12-07T15:36:53+00:00",
+  "generated_at": "2026-12-07T19:10:17+00:00",
+  "next_update_expected_at": "2026-12-08T19:10:17+00:00",
   "network": {
     "id": "flare-coston2",
     "chain_id": 114,
@@ -16,10 +16,10 @@
       "last_reviewed": "2026-07-29"
     },
     "liveness": {
-      "checked_at": "2026-12-06T15:36:53+00:00",
+      "checked_at": "2026-12-07T19:10:17+00:00",
       "rpc_responding": true,
       "chain_advancing": true,
-      "latest_block": 38672601,
+      "latest_block": 38715646,
       "block_age_seconds": 0
     },
     "faucet_ids": [
@@ -35,7 +35,7 @@
       "currency": "FLARE",
       "status": "working",
       "verification": "onchain",
-      "checked_at": "2026-12-06T15:36:53+00:00",
+      "checked_at": "2026-12-07T19:10:17+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
@@ -46,10 +46,10 @@
       "notes": null,
       "evidence": {
         "http_status": 200,
-        "wallet_balance": "27984066.387165",
+        "wallet_balance": "27982865.29649",
         "wallet_balance_unit": "C2FLR",
-        "payouts_sent": 170239,
-        "last_dispensed_at": "2026-12-06T08:24:53+00:00"
+        "payouts_sent": 170273,
+        "last_dispensed_at": "2026-12-07T16:46:17+00:00"
       }
     }
   ]
