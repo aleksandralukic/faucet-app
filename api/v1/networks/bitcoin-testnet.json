@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T22:04:00+00:00",
-  "next_update_expected_at": "2026-12-13T22:04:00+00:00",
+  "generated_at": "2026-12-13T21:25:59+00:00",
+  "next_update_expected_at": "2026-12-14T21:25:59+00:00",
   "network": {
     "id": "bitcoin-testnet",
     "chain_id": null,
@@ -16,7 +16,7 @@
       "last_reviewed": "2026-07-29"
     },
     "liveness": {
-      "checked_at": "2026-12-12T22:04:00+00:00",
+      "checked_at": "2026-12-13T21:25:59+00:00",
       "rpc_responding": null,
       "chain_advancing": null,
       "latest_block": null,
@@ -37,7 +37,7 @@
       "currency": "BTC",
       "status": "working",
       "verification": "http",
-      "checked_at": "2026-12-12T22:04:00+00:00",
+      "checked_at": "2026-12-13T21:25:59+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
@@ -62,7 +62,7 @@
       "currency": "BTC",
       "status": "degraded",
       "verification": "onchain",
-      "checked_at": "2026-12-12T22:04:00+00:00",
+      "checked_at": "2026-12-13T21:25:59+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
@@ -75,8 +75,8 @@
         "http_status": 200,
         "wallet_balance": "0.0",
         "wallet_balance_unit": "tBTC",
-        "payouts_sent": 10654,
-        "last_dispensed_at": "2026-12-12T12:28:00+00:00"
+        "payouts_sent": 10664,
+        "last_dispensed_at": "2026-12-13T19:01:59+00:00"
       }
     },
     {
@@ -87,7 +87,7 @@
       "currency": "BTC",
       "status": "working",
       "verification": "http",
-      "checked_at": "2026-12-12T22:04:00+00:00",
+      "checked_at": "2026-12-13T21:25:59+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
