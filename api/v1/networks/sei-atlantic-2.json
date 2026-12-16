@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T02:16:16+00:00",
-  "next_update_expected_at": "2026-12-17T02:16:16+00:00",
+  "generated_at": "2026-12-16T17:09:19+00:00",
+  "next_update_expected_at": "2026-12-17T17:09:19+00:00",
   "network": {
     "id": "sei-atlantic-2",
     "chain_id": 1328,
@@ -16,10 +16,10 @@
       "last_reviewed": "2026-07-29"
     },
     "liveness": {
-      "checked_at": "2026-12-16T02:16:16+00:00",
+      "checked_at": "2026-12-16T17:09:19+00:00",
       "rpc_responding": true,
       "chain_advancing": true,
-      "latest_block": 289962006,
+      "latest_block": 290091997,
       "block_age_seconds": 0
     },
     "faucet_ids": [
@@ -35,7 +35,7 @@
       "currency": "SEI",
       "status": "working",
       "verification": "onchain",
-      "checked_at": "2026-12-16T02:16:16+00:00",
+      "checked_at": "2026-12-16T17:09:19+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
@@ -46,9 +46,9 @@
       "notes": null,
       "evidence": {
         "http_status": null,
-        "wallet_balance": "651742.92086",
+        "wallet_balance": "651732.533319",
         "wallet_balance_unit": "SEI",
-        "payouts_sent": 2524608,
+        "payouts_sent": 2524854,
         "last_dispensed_at": null
       }
     }
