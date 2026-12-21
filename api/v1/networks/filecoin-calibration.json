@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T12:06:32+00:00",
-  "next_update_expected_at": "2026-12-21T12:06:32+00:00",
+  "generated_at": "2026-12-21T15:05:07+00:00",
+  "next_update_expected_at": "2026-12-22T15:05:07+00:00",
   "network": {
     "id": "filecoin-calibration",
     "chain_id": 314159,
@@ -16,11 +16,11 @@
       "last_reviewed": "2026-07-29"
     },
     "liveness": {
-      "checked_at": "2026-12-20T12:06:32+00:00",
+      "checked_at": "2026-12-21T15:05:07+00:00",
       "rpc_responding": true,
       "chain_advancing": true,
-      "latest_block": 4348066,
-      "block_age_seconds": 32
+      "latest_block": 4351304,
+      "block_age_seconds": 7
     },
     "faucet_ids": [
       "beryx-filecoin"
@@ -33,9 +33,9 @@
       "name": "Beryx Filecoin Faucet",
       "url": "https://beryx.zondax.ch/faucet",
       "currency": "FIL",
-      "status": "working",
-      "verification": "onchain",
-      "checked_at": "2026-12-20T12:06:32+00:00",
+      "status": "down",
+      "verification": "http",
+      "checked_at": "2026-12-21T15:05:07+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
@@ -46,10 +46,10 @@
       "notes": null,
       "evidence": {
         "http_status": 404,
-        "wallet_balance": "106110.904033",
-        "wallet_balance_unit": "tFIL",
-        "payouts_sent": 45969,
-        "last_dispensed_at": "2026-11-15T00:06:32+00:00"
+        "wallet_balance": null,
+        "wallet_balance_unit": null,
+        "payouts_sent": null,
+        "last_dispensed_at": null
       }
     }
   ]
