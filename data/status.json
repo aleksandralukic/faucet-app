@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T13:55:59+00:00",
+  "generatedAt": "2026-12-23T13:41:28+00:00",
   "totalFaucets": 51,
   "summary": {
-    "up": 34,
+    "up": 35,
     "down": 8,
-    "degraded": 8,
+    "degraded": 7,
     "manual": 1
   },
   "tiers": {
@@ -15,7 +15,7 @@
   "results": [
     {
       "id": "aave-staging",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T13:03:38+00:00",
       "url": "https://app.aave.com/faucet/",
       "history": [
@@ -52,7 +52,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 403,
-      "responseMs": 117,
+      "responseMs": 68,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -63,7 +63,7 @@
     },
     {
       "id": "polypore-atom",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://faucet-2.polypore.xyz/",
       "history": [
@@ -100,7 +100,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": null,
-      "responseMs": 158,
+      "responseMs": 93,
       "error": "Domain does not resolve (DNS failure)",
       "signals": [],
       "redirectedTo": null,
@@ -114,7 +114,7 @@
     },
     {
       "id": "cardano-preprod",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://docs.cardano.org/cardano-testnet/tools/faucet/",
       "history": [
@@ -151,7 +151,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 160,
+      "responseMs": 272,
       "error": null,
       "signals": [
         "js-rendered-shell"
@@ -164,7 +164,7 @@
     },
     {
       "id": "bnb-smart-chain",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://www.bnbchain.org/en/testnet-faucet",
       "history": [
@@ -201,7 +201,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 824,
+      "responseMs": 1116,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -212,7 +212,7 @@
     },
     {
       "id": "googol-bch",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-09-24T11:42:08+00:00",
       "url": "https://tbch.googol.cash/",
       "history": [
@@ -249,7 +249,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 537,
+      "responseMs": 393,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -260,7 +260,7 @@
     },
     {
       "id": "mainnetcash-bch",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-28T13:01:24+00:00",
       "url": "https://rest-unstable.mainnet.cash/faucet.html",
       "history": [
@@ -297,7 +297,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 690,
+      "responseMs": 519,
       "error": null,
       "signals": [
         "js-rendered-shell"
@@ -310,7 +310,7 @@
     },
     {
       "id": "bitcoinfaucet-uo1",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-10-26T12:56:14+00:00",
       "url": "https://bitcoinfaucet.uo1.net/",
       "history": [
@@ -347,7 +347,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 533,
+      "responseMs": 408,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -358,11 +358,10 @@
     },
     {
       "id": "coinfaucet-btc",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
-      "statusSince": "2026-12-19T11:58:12+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
+      "statusSince": "2026-12-23T13:41:28+00:00",
       "url": "https://coinfaucet.eu/en/btc-testnet/",
       "history": [
-        "degraded",
         "up",
         "degraded",
         "up",
@@ -391,37 +390,40 @@
         "degraded",
         "degraded",
         "degraded",
-        "degraded"
+        "degraded",
+        "up"
       ],
-      "uptimePct": 57,
+      "uptimePct": 60,
       "httpStatus": 200,
-      "responseMs": 642,
+      "responseMs": 667,
       "error": null,
       "signals": [],
       "redirectedTo": null,
-      "status": "degraded",
-      "reason": "On-chain looks dry: holds 0 tBTC \u00b7 10,728 transactions \u00b7 last dispensed 1d ago",
+      "status": "up",
+      "reason": "On-chain: holds 0.0009525 tBTC \u00b7 10,733 transactions \u00b7 last dispensed 0d ago",
       "failureKind": null,
       "onchain": {
-        "ok": false,
+        "ok": true,
         "chain": "bitcoin-testnet",
         "symbol": "tBTC",
-        "balance": 0.0,
-        "balanceStr": "0 tBTC",
-        "payoutsSent": 10728,
+        "balance": 0.000953,
+        "balanceStr": "0.0009525 tBTC",
+        "payoutsSent": 10733,
         "countLabel": "transactions",
-        "lastDispenseDays": 1.0,
-        "evidence": "holds 0 tBTC \u00b7 10,728 transactions \u00b7 last dispensed 1d ago"
+        "lastDispenseDays": 0.0,
+        "evidence": "holds 0.0009525 tBTC \u00b7 10,733 transactions \u00b7 last dispensed 0d ago"
       },
+      "failureLabel": null,
+      "failureAdvice": null,
+      "failurePermanent": null,
       "verificationTier": "onchain"
     },
     {
       "id": "devwork-btc",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
-      "statusSince": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
+      "statusSince": "2026-12-23T13:41:28+00:00",
       "url": "https://testnet-faucet.devwork.tech/",
       "history": [
-        "up",
         "down",
         "up",
         "up",
@@ -450,25 +452,23 @@
         "up",
         "down",
         "up",
-        "down"
+        "down",
+        "up"
       ],
       "uptimePct": 77,
-      "httpStatus": null,
-      "responseMs": 52485,
-      "error": "Timed out after 25s",
+      "httpStatus": 200,
+      "responseMs": 670,
+      "error": null,
       "signals": [],
       "redirectedTo": null,
-      "status": "down",
-      "reason": "Timed out after 25s",
-      "failureKind": "timeout",
-      "failureLabel": "Timed out",
-      "failureAdvice": "No response within the timeout. Could be an overloaded faucet or a slow network \u2014 may recover on its own.",
-      "failurePermanent": false,
+      "status": "up",
+      "reason": "HTTP 200",
+      "failureKind": null,
       "verificationTier": "http"
     },
     {
       "id": "agoric-devnet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://devnet.faucet.agoric.net/",
       "history": [
@@ -505,7 +505,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 1250,
+      "responseMs": 1025,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -516,7 +516,7 @@
     },
     {
       "id": "westend-matrix",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-08-30T18:09:25+00:00",
       "url": "https://faucet.polkadot.io/westend",
       "history": [
@@ -553,7 +553,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 175,
+      "responseMs": 212,
       "error": null,
       "signals": [
         "js-rendered-shell"
@@ -566,7 +566,7 @@
     },
     {
       "id": "sepolia-faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://cloud.google.com/application/web3/faucet/ethereum/sepolia",
       "history": [
@@ -603,7 +603,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 253,
+      "responseMs": 317,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -614,7 +614,7 @@
     },
     {
       "id": "pk910-sepolia",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-28T11:56:11+00:00",
       "url": "https://sepolia-faucet.pk910.de/",
       "history": [
@@ -651,23 +651,23 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 1214,
+      "responseMs": 868,
       "error": null,
       "signals": [],
       "redirectedTo": null,
       "status": "up",
-      "reason": "On-chain: holds 11,166 ETH \u00b7 5,716,204 payouts sent \u00b7 last dispensed 0d ago",
+      "reason": "On-chain: holds 8,095 ETH \u00b7 5,718,264 payouts sent",
       "failureKind": null,
       "onchain": {
         "ok": true,
         "chain": "sepolia",
         "symbol": "ETH",
-        "balance": 11166.030213,
-        "balanceStr": "11,166 ETH",
-        "payoutsSent": 5716204,
+        "balance": 8094.827077,
+        "balanceStr": "8,095 ETH",
+        "payoutsSent": 5718264,
         "countLabel": "payouts sent",
-        "lastDispenseDays": 0.0,
-        "evidence": "holds 11,166 ETH \u00b7 5,716,204 payouts sent \u00b7 last dispensed 0d ago"
+        "lastDispenseDays": null,
+        "evidence": "holds 8,095 ETH \u00b7 5,718,264 payouts sent"
       },
       "failureLabel": null,
       "failureAdvice": null,
@@ -676,7 +676,7 @@
     },
     {
       "id": "solfaucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://solfaucet.com/",
       "history": [
@@ -713,7 +713,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 375,
+      "responseMs": 361,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -724,7 +724,7 @@
     },
     {
       "id": "xrpl-tx-sender",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://xrpl.org/resources/dev-tools/tx-sender",
       "history": [
@@ -761,7 +761,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 622,
+      "responseMs": 204,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -772,7 +772,7 @@
     },
     {
       "id": "algoexplorer-dispenser",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T13:20:22+00:00",
       "url": "https://lora.algokit.io/testnet/fund",
       "history": [
@@ -809,25 +809,25 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 59,
+      "responseMs": 192,
       "error": null,
       "signals": [
         "js-rendered-shell"
       ],
       "redirectedTo": null,
       "status": "up",
-      "reason": "On-chain: holds 5,988 ALGO \u00b7 last dispensed 0.1d ago",
+      "reason": "On-chain: holds 5,869 ALGO \u00b7 last dispensed 0d ago",
       "failureKind": null,
       "onchain": {
         "ok": true,
         "chain": "algorand-testnet",
         "symbol": "ALGO",
-        "balance": 5988.312823,
-        "balanceStr": "5,988 ALGO",
+        "balance": 5869.299823,
+        "balanceStr": "5,869 ALGO",
         "payoutsSent": null,
         "countLabel": "transactions",
-        "lastDispenseDays": 0.1,
-        "evidence": "holds 5,988 ALGO \u00b7 last dispensed 0.1d ago"
+        "lastDispenseDays": 0.0,
+        "evidence": "holds 5,869 ALGO \u00b7 last dispensed 0d ago"
       },
       "failureLabel": null,
       "failureAdvice": null,
@@ -836,7 +836,7 @@
     },
     {
       "id": "shibe-technology",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://shibe.technology/",
       "history": [
@@ -873,7 +873,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": null,
-      "responseMs": 28,
+      "responseMs": 55,
       "error": "Domain does not resolve (DNS failure)",
       "signals": [],
       "redirectedTo": null,
@@ -887,7 +887,7 @@
     },
     {
       "id": "stellar-friendbot",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://friendbot.stellar.org/",
       "history": [
@@ -924,23 +924,23 @@
       ],
       "uptimePct": 100,
       "httpStatus": 400,
-      "responseMs": 279,
+      "responseMs": 91,
       "error": null,
       "signals": [],
       "redirectedTo": null,
       "status": "up",
-      "reason": "On-chain: holds 17.1B XLM \u00b7 last dispensed 0d ago",
+      "reason": "On-chain: holds 16.5B XLM \u00b7 last dispensed 0d ago",
       "failureKind": null,
       "onchain": {
         "ok": true,
         "chain": "stellar-testnet",
         "symbol": "XLM",
-        "balance": 17104760961.215208,
-        "balanceStr": "17.1B XLM",
+        "balance": 16514635627.856632,
+        "balanceStr": "16.5B XLM",
         "payoutsSent": null,
         "countLabel": "transactions",
         "lastDispenseDays": 0.0,
-        "evidence": "holds 17.1B XLM \u00b7 last dispensed 0d ago"
+        "evidence": "holds 16.5B XLM \u00b7 last dispensed 0d ago"
       },
       "failureLabel": null,
       "failureAdvice": null,
@@ -949,7 +949,7 @@
     },
     {
       "id": "circle-faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://faucet.circle.com/",
       "history": [
@@ -986,7 +986,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 230,
+      "responseMs": 268,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -997,7 +997,7 @@
     },
     {
       "id": "covalent-avax",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://core.app/tools/testnet-faucet?subnet=c&token=c",
       "history": [
@@ -1034,7 +1034,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 1980,
+      "responseMs": 620,
       "error": null,
       "signals": [],
       "redirectedTo": "https://build.avax.network/console/primary-network/faucet",
@@ -1059,7 +1059,7 @@
     },
     {
       "id": "flow-testnet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://faucet.flow.com/fund-account",
       "history": [
@@ -1096,7 +1096,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 96,
+      "responseMs": 175,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1107,7 +1107,7 @@
     },
     {
       "id": "flare-faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://faucet.flare.network/",
       "history": [
@@ -1144,23 +1144,23 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 249,
+      "responseMs": 324,
       "error": null,
       "signals": [],
       "redirectedTo": null,
       "status": "up",
-      "reason": "On-chain: holds 27,958,445 C2FLR \u00b7 170,909 payouts sent \u00b7 last dispensed 0.1d ago",
+      "reason": "On-chain: holds 27,954,143 C2FLR \u00b7 170,991 payouts sent \u00b7 last dispensed 0d ago",
       "failureKind": null,
       "onchain": {
         "ok": true,
         "chain": "flare-coston2",
         "symbol": "C2FLR",
-        "balance": 27958444.896006,
-        "balanceStr": "27,958,445 C2FLR",
-        "payoutsSent": 170909,
+        "balance": 27954142.686327,
+        "balanceStr": "27,954,143 C2FLR",
+        "payoutsSent": 170991,
         "countLabel": "payouts sent",
-        "lastDispenseDays": 0.1,
-        "evidence": "holds 27,958,445 C2FLR \u00b7 170,909 payouts sent \u00b7 last dispensed 0.1d ago"
+        "lastDispenseDays": 0.0,
+        "evidence": "holds 27,954,143 C2FLR \u00b7 170,991 payouts sent \u00b7 last dispensed 0d ago"
       },
       "failureLabel": null,
       "failureAdvice": null,
@@ -1169,7 +1169,7 @@
     },
     {
       "id": "polygon-faucet-matic",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://faucet.polygon.technology/",
       "history": [
@@ -1206,7 +1206,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 403,
-      "responseMs": 40,
+      "responseMs": 282,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1220,7 +1220,7 @@
     },
     {
       "id": "fantom-faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://faucet.fantom.network/",
       "history": [
@@ -1257,7 +1257,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": null,
-      "responseMs": 3,
+      "responseMs": 169,
       "error": "Domain does not resolve (DNS failure)",
       "signals": [],
       "redirectedTo": null,
@@ -1271,7 +1271,7 @@
     },
     {
       "id": "sonic-testnet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T14:07:59+00:00",
       "url": "https://testnet.soniclabs.com/account",
       "history": [
@@ -1308,7 +1308,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 190,
+      "responseMs": 185,
       "error": null,
       "signals": [
         "js-rendered-shell"
@@ -1321,7 +1321,7 @@
     },
     {
       "id": "bithomp-faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-10-10T12:28:07+00:00",
       "url": "https://test.bithomp.com/faucet",
       "history": [
@@ -1358,7 +1358,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 403,
-      "responseMs": 38,
+      "responseMs": 116,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1372,7 +1372,7 @@
     },
     {
       "id": "core-testnet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-11-06T14:13:18+00:00",
       "url": "https://scan.test2.btcs.network/faucet",
       "history": [
@@ -1409,7 +1409,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 522,
-      "responseMs": 19704,
+      "responseMs": 19850,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1427,7 +1427,7 @@
     },
     {
       "id": "sui-faucet-docs",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T13:20:22+00:00",
       "url": "https://faucet.sui.io/",
       "history": [
@@ -1464,7 +1464,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 126,
+      "responseMs": 174,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "hedera-portal",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-10-08T13:25:07+00:00",
       "url": "https://portal.hedera.com/",
       "history": [
@@ -1512,7 +1512,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 403,
-      "responseMs": 63,
+      "responseMs": 76,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1526,7 +1526,7 @@
     },
     {
       "id": "dash-crowdnode",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "http://faucet.test.dash.crowdnode.io/",
       "history": [
@@ -1563,7 +1563,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": null,
-      "responseMs": 52104,
+      "responseMs": 52136,
       "error": "Timed out after 25s",
       "signals": [],
       "redirectedTo": null,
@@ -1577,7 +1577,7 @@
     },
     {
       "id": "hiro-stacks-api",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://explorer.hiro.so/sandbox/faucet?chain=testnet",
       "history": [
@@ -1614,7 +1614,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 563,
+      "responseMs": 423,
       "error": null,
       "signals": [],
       "redirectedTo": "https://explorer.stacks.co/sandbox/faucet?chain=testnet",
@@ -1625,7 +1625,7 @@
     },
     {
       "id": "faucy-vfy",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-11-09T16:11:24+00:00",
       "url": "https://faucy.app/",
       "history": [
@@ -1662,7 +1662,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 403,
-      "responseMs": 73,
+      "responseMs": 133,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1676,7 +1676,7 @@
     },
     {
       "id": "polygon-faucet-pol",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://faucet.polygon.technology/",
       "history": [
@@ -1713,7 +1713,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 403,
-      "responseMs": 40,
+      "responseMs": 282,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1727,7 +1727,7 @@
     },
     {
       "id": "aptos-testnet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://aptos.dev/network/faucet",
       "history": [
@@ -1764,7 +1764,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 218,
+      "responseMs": 279,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1775,7 +1775,7 @@
     },
     {
       "id": "multiversx-devnet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://devnet-wallet.multiversx.com/",
       "history": [
@@ -1812,7 +1812,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 466,
+      "responseMs": 632,
       "error": null,
       "signals": [
         "js-rendered-shell"
@@ -1825,7 +1825,7 @@
     },
     {
       "id": "beryx-filecoin",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-12-21T15:05:07+00:00",
       "url": "https://beryx.zondax.ch/faucet",
       "history": [
@@ -1856,13 +1856,13 @@
         "up",
         "up",
         "up",
-        "up",
+        "down",
         "down",
         "down"
       ],
-      "uptimePct": 93,
+      "uptimePct": 90,
       "httpStatus": 404,
-      "responseMs": 126,
+      "responseMs": 308,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -1880,7 +1880,7 @@
     },
     {
       "id": "near-faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T13:20:22+00:00",
       "url": "https://near-faucet.io/",
       "history": [
@@ -1917,25 +1917,25 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 4400,
+      "responseMs": 4585,
       "error": null,
       "signals": [
         "js-rendered-shell"
       ],
       "redirectedTo": null,
       "status": "up",
-      "reason": "On-chain: holds 187.09 NEAR \u00b7 last dispensed 0.3d ago",
+      "reason": "On-chain: holds 252.08 NEAR \u00b7 last dispensed 0.2d ago",
       "failureKind": null,
       "onchain": {
         "ok": true,
         "chain": "near-testnet",
         "symbol": "NEAR",
-        "balance": 187.090341,
-        "balanceStr": "187.09 NEAR",
+        "balance": 252.077594,
+        "balanceStr": "252.08 NEAR",
         "payoutsSent": null,
         "countLabel": "transactions",
-        "lastDispenseDays": 0.3,
-        "evidence": "holds 187.09 NEAR \u00b7 last dispensed 0.3d ago"
+        "lastDispenseDays": 0.2,
+        "evidence": "holds 252.08 NEAR \u00b7 last dispensed 0.2d ago"
       },
       "failureLabel": null,
       "failureAdvice": null,
@@ -1944,7 +1944,7 @@
     },
     {
       "id": "zilliqa-faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-20T16:36:23+00:00",
       "url": "https://dev-wallet.zilliqa.com/faucet",
       "history": [
@@ -1981,7 +1981,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": null,
-      "responseMs": 9,
+      "responseMs": 78,
       "error": "Domain does not resolve (DNS failure)",
       "signals": [],
       "redirectedTo": null,
@@ -1995,7 +1995,7 @@
     },
     {
       "id": "sei-atlantic",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-21T11:59:25+00:00",
       "url": "https://atlantic-2.app.sei.io/faucet/",
       "history": [
@@ -2032,12 +2032,12 @@
       ],
       "uptimePct": 100,
       "httpStatus": null,
-      "responseMs": 33,
+      "responseMs": 106,
       "error": "Domain does not resolve (DNS failure)",
       "signals": [],
       "redirectedTo": null,
       "status": "up",
-      "reason": "On-chain: holds 651,358 SEI \u00b7 2,533,734 payouts sent",
+      "reason": "On-chain: holds 651,241 SEI \u00b7 2,536,488 payouts sent",
       "failureKind": null,
       "failureLabel": null,
       "failureAdvice": null,
@@ -2046,18 +2046,18 @@
         "ok": true,
         "chain": "sei-atlantic",
         "symbol": "SEI",
-        "balance": 651357.568295,
-        "balanceStr": "651,358 SEI",
-        "payoutsSent": 2533734,
+        "balance": 651241.278458,
+        "balanceStr": "651,241 SEI",
+        "payoutsSent": 2536488,
         "countLabel": "payouts sent",
         "lastDispenseDays": null,
-        "evidence": "holds 651,358 SEI \u00b7 2,533,734 payouts sent"
+        "evidence": "holds 651,241 SEI \u00b7 2,536,488 payouts sent"
       },
       "verificationTier": "onchain"
     },
     {
       "id": "provenance-explorer",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-21T11:59:25+00:00",
       "url": "https://developer.provenance.io/",
       "history": [
@@ -2105,7 +2105,7 @@
     },
     {
       "id": "kaia-kairos",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-27T14:07:08+00:00",
       "url": "https://www.kaia.io/faucet",
       "history": [
@@ -2142,7 +2142,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 164,
+      "responseMs": 282,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -2153,12 +2153,11 @@
     },
     {
       "id": "cypherfaucet-ltc",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
-      "statusSince": "2026-12-20T12:06:32+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
+      "statusSince": "2026-12-23T13:41:28+00:00",
       "url": "https://cypherfaucet.com/ltc-testnet",
       "history": [
         "up",
-        "up",
         "down",
         "up",
         "down",
@@ -2186,22 +2185,26 @@
         "down",
         "up",
         "up",
-        "up"
+        "up",
+        "down"
       ],
-      "uptimePct": 60,
-      "httpStatus": 200,
-      "responseMs": 17369,
-      "error": null,
+      "uptimePct": 57,
+      "httpStatus": null,
+      "responseMs": 52151,
+      "error": "Timed out after 25s",
       "signals": [],
       "redirectedTo": null,
-      "status": "up",
-      "reason": "HTTP 200",
-      "failureKind": null,
+      "status": "down",
+      "reason": "Timed out after 25s",
+      "failureKind": "timeout",
+      "failureLabel": "Timed out",
+      "failureAdvice": "No response within the timeout. Could be an overloaded faucet or a slow network \u2014 may recover on its own.",
+      "failurePermanent": false,
       "verificationTier": "http"
     },
     {
       "id": "base-sepolia-cdp",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T12:37:19+00:00",
       "url": "https://portal.cdp.coinbase.com/products/faucet",
       "history": [
@@ -2238,7 +2241,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 278,
+      "responseMs": 211,
       "error": null,
       "signals": [
         "js-rendered-shell"
@@ -2251,7 +2254,7 @@
     },
     {
       "id": "arbitrum-sepolia-l2faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-08-30T18:09:25+00:00",
       "url": "https://www.l2faucet.com/arbitrum",
       "history": [
@@ -2288,7 +2291,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 200,
-      "responseMs": 159,
+      "responseMs": 270,
       "error": null,
       "signals": [
         "under maintenance"
@@ -2304,7 +2307,7 @@
     },
     {
       "id": "optimism-sepolia-superchain",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T12:37:19+00:00",
       "url": "https://console.optimism.io/faucet",
       "history": [
@@ -2341,7 +2344,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 216,
+      "responseMs": 303,
       "error": null,
       "signals": [
         "js-rendered-shell"
@@ -2354,7 +2357,7 @@
     },
     {
       "id": "scroll-sepolia-l2faucet",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-08-30T18:09:25+00:00",
       "url": "https://www.l2faucet.com/scroll",
       "history": [
@@ -2391,7 +2394,7 @@
       ],
       "uptimePct": 0,
       "httpStatus": 200,
-      "responseMs": 96,
+      "responseMs": 138,
       "error": null,
       "signals": [
         "under maintenance"
@@ -2407,7 +2410,7 @@
     },
     {
       "id": "linea-sepolia",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T12:40:01+00:00",
       "url": "https://thirdweb.com/linea-sepolia",
       "history": [
@@ -2444,7 +2447,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 183,
+      "responseMs": 350,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -2455,7 +2458,7 @@
     },
     {
       "id": "celo-alfajores",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-07-29T12:37:19+00:00",
       "url": "https://faucet.celo.org/",
       "history": [
@@ -2492,7 +2495,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 537,
+      "responseMs": 576,
       "error": null,
       "signals": [],
       "redirectedTo": "https://faucet.celo.org/celo-sepolia",
@@ -2503,7 +2506,7 @@
     },
     {
       "id": "hyperliquid-drip",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-08-30T18:04:31+00:00",
       "url": "https://app.hyperliquid-testnet.xyz/drip",
       "history": [
@@ -2540,7 +2543,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 219,
+      "responseMs": 234,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -2551,7 +2554,7 @@
     },
     {
       "id": "chainstack-hyperevm",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-08-30T18:04:31+00:00",
       "url": "https://faucet.chainstack.com/hyperliquid-testnet-faucet",
       "history": [
@@ -2588,7 +2591,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 637,
+      "responseMs": 750,
       "error": null,
       "signals": [],
       "redirectedTo": null,
@@ -2599,7 +2602,7 @@
     },
     {
       "id": "thirdweb-hyperevm",
-      "checkedAt": "2026-12-22T13:55:59+00:00",
+      "checkedAt": "2026-12-23T13:41:28+00:00",
       "statusSince": "2026-08-30T18:04:31+00:00",
       "url": "https://thirdweb.com/HyperEVM-testnet",
       "history": [
@@ -2636,7 +2639,7 @@
       ],
       "uptimePct": 100,
       "httpStatus": 200,
-      "responseMs": 212,
+      "responseMs": 233,
       "error": null,
       "signals": [],
       "redirectedTo": null,
