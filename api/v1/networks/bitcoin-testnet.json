@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T13:41:28+00:00",
-  "next_update_expected_at": "2026-12-24T13:41:28+00:00",
+  "generated_at": "2026-12-24T13:46:41+00:00",
+  "next_update_expected_at": "2026-12-25T13:46:41+00:00",
   "network": {
     "id": "bitcoin-testnet",
     "chain_id": null,
@@ -16,7 +16,7 @@
       "last_reviewed": "2026-07-29"
     },
     "liveness": {
-      "checked_at": "2026-12-23T13:41:28+00:00",
+      "checked_at": "2026-12-24T13:46:41+00:00",
       "rpc_responding": null,
       "chain_advancing": null,
       "latest_block": null,
@@ -37,7 +37,7 @@
       "currency": "BTC",
       "status": "working",
       "verification": "http",
-      "checked_at": "2026-12-23T13:41:28+00:00",
+      "checked_at": "2026-12-24T13:46:41+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
@@ -62,7 +62,7 @@
       "currency": "BTC",
       "status": "working",
       "verification": "onchain",
-      "checked_at": "2026-12-23T13:41:28+00:00",
+      "checked_at": "2026-12-24T13:46:41+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
@@ -72,11 +72,11 @@
       "claim_api": null,
       "notes": "Alternative when bitcoinfaucet.uo1.net fails. Does not work with SegWit.",
       "evidence": {
-        "http_status": 200,
-        "wallet_balance": "0.000953",
+        "http_status": 500,
+        "wallet_balance": "0.000249",
         "wallet_balance_unit": "tBTC",
-        "payouts_sent": 10733,
-        "last_dispensed_at": "2026-12-23T13:41:28+00:00"
+        "payouts_sent": 10750,
+        "last_dispensed_at": "2026-12-24T11:22:41+00:00"
       }
     },
     {
@@ -87,7 +87,7 @@
       "currency": "BTC",
       "status": "working",
       "verification": "http",
-      "checked_at": "2026-12-23T13:41:28+00:00",
+      "checked_at": "2026-12-24T13:46:41+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
