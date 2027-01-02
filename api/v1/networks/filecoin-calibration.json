@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T14:54:35+00:00",
-  "next_update_expected_at": "2027-01-02T14:54:35+00:00",
+  "generated_at": "2027-01-02T13:37:18+00:00",
+  "next_update_expected_at": "2027-01-03T13:37:18+00:00",
   "network": {
     "id": "filecoin-calibration",
     "chain_id": 314159,
@@ -16,11 +16,11 @@
       "last_reviewed": "2026-07-29"
     },
     "liveness": {
-      "checked_at": "2027-01-01T14:54:35+00:00",
+      "checked_at": "2027-01-02T13:37:18+00:00",
       "rpc_responding": true,
       "chain_advancing": true,
-      "latest_block": 4382963,
-      "block_age_seconds": 5
+      "latest_block": 4385688,
+      "block_age_seconds": 18
     },
     "faucet_ids": [
       "beryx-filecoin"
@@ -35,7 +35,7 @@
       "currency": "FIL",
       "status": "down",
       "verification": "http",
-      "checked_at": "2027-01-01T14:54:35+00:00",
+      "checked_at": "2027-01-02T13:37:18+00:00",
       "amount": null,
       "cooldown": null,
       "friction": [
